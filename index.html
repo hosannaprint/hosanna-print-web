@@ -456,61 +456,61 @@ a:hover{color:#16201A}
     </sc-if>
   </div>
   <div ref="{{ galRef }}" data-hscroll="" tabindex="0" role="region" aria-label="Ukážky našich prác" onKeyDown="{{ galKey }}" onScroll="{{ galScroll }}" style="margin-top:clamp(32px,4vw,48px);display:flex;gap:20px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-snap-type:x proximity;scroll-padding-left:calc(max(0px, (100% - 1280px) / 2) + clamp(20px,4vw,48px));padding:0 clamp(20px,4vw,48px) 4px calc(max(0px, (100% - 1280px) / 2) + clamp(20px,4vw,48px));cursor:{{ galCursor }};outline:none;user-select:none;-webkit-user-select:none" style-focus="box-shadow:inset 0 0 0 2px #798C7D">
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/ecav-batizovce-gerlachov-adventny-kalendar.webp" alt="Vylupovacie adventné kalendáre pre Cirkevný zbor ECAV Batizovce – Gerlachov" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Adventné kalendáre · ECAV Batizovce</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Adventné kalendáre · ECAV Batizovce</figcaption>
     </figure>
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/inform-holograficke-nalepky.webp" alt="Holografické laminované nálepky pre event INFORM" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Holografické nálepky · INFORM</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Holografické nálepky · INFORM</figcaption>
     </figure>
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/monks-and-freaks-plagat-inform.webp" alt="Plagát A3 pre Monks and Freaks" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Plagát A3 · Monks and Freaks</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Plagát A3 · Monks and Freaks</figcaption>
     </figure>
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/ecav-batizovce-gerlachov.webp" alt="Bridlicová pamätnica pre zlatá konfirmácia" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Bridlicová pamätnica · zlatá konfirmácia</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Bridlicová pamätnica · zlatá konfirmácia</figcaption>
     </figure>
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/kubiq-studios-vizitky.webp" alt="Vizitky pre KUBIQ Studios" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Vizitky · KUBIQ Studios</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Vizitky · KUBIQ Studios</figcaption>
     </figure>
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/obec-gerlachov-plagat-700-vyrocie.webp" alt="Plagát A3 pre obec Gerlachov" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Plagát A3 · obec Gerlachov</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Plagát A3 · obec Gerlachov</figcaption>
     </figure>
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/tabor-vendovcov-drevene-medaile.webp" alt="Drevené medaily pre tábor Vendovcov" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Drevené medaily · tábor Vendovcov</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Drevené medaily · tábor Vendovcov</figcaption>
     </figure>
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/svadobne-oznamenie-lucia-a-andrej.webp" alt="Svadobné oznámenie pre Lucia a Andrej" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Svadobné oznámenie · Lucia &amp; Andrej</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Svadobné oznámenie · Lucia &amp; Andrej</figcaption>
     </figure>
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/optika-krigovsky-nalepky.webp" alt="Nálepky pre Optika Krigovsky" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Nálepky · Optika Krigovsky</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Nálepky · Optika Krigovsky</figcaption>
     </figure>
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/stoplus-camp-plagat.webp" alt="Plagát A3 pre STO+ camp" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Plagát A3 · STO+ camp</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Plagát A3 · STO+ camp</figcaption>
     </figure>
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/obec-gerlachov-dakovny-list.webp" alt="Ďakovné listy pre obec Gerlachov" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Ďakovné listy · obec Gerlachov</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Ďakovné listy · obec Gerlachov</figcaption>
     </figure>
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/ecav-batizovce-gerlachov-zalozky.webp" alt="Záložky pre ECAV Batizovce-Gerlachov" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Záložky · ECAV Batizovce-Gerlachov</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Záložky · ECAV Batizovce-Gerlachov</figcaption>
     </figure>
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/predvolebne-stretnutie-velky-slavkov-pozvanka.webp" alt="Pozvánky pre Veľký Slavkov" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Pozvánky · Veľký Slavkov</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Pozvánky · Veľký Slavkov</figcaption>
     </figure>
-    <figure style="flex:none;margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
+    <figure style="flex:none;width:{{ galW }};margin:0;display:flex;flex-direction:column;gap:12px;scroll-snap-align:start">
       <div style="height:{{ galH }};aspect-ratio:3 / 4;border-radius:4px;overflow:hidden;background:#EBEFE7"><img src="uploads/tabor-vendovcov-plagat.webp" alt="Pamätný diplom pre tábor Vendovcov" draggable="false" data-zoom="" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 300ms cubic-bezier(0.22, 1, 0.36, 1);pointer-events:auto" style-hover="transform:scale(1.03)"></div>
-      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;white-space:nowrap">Pamätný diplom · tábor Vendovcov</figcaption>
+      <figcaption style="font-size:13px;line-height:1.4;color:#8C8880;text-wrap:pretty">Pamätný diplom · tábor Vendovcov</figcaption>
     </figure>
     
   </div>
@@ -946,6 +946,7 @@ class Component extends DCLogic {
       stepPad: desk ? '0px' : '0px 0px 32px',
       galRef: this.galRef,
       galH: mobile ? '280px' : '420px',
+      galW: mobile ? '210px' : '315px',
       galArrows: !mobile,
       galCursor: this.state.galDrag ? 'grabbing' : 'grab',
       galScroll: () => this.galUpdate(),
